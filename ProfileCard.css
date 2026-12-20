@@ -1,0 +1,58 @@
+body {
+  background-color: black;
+}
+
+.main-div {
+  width: 300px;
+  height: 400px;
+  padding: 20px;
+  margin: 30px auto;
+  border: 2px solid black;
+  border-radius: 10px;
+  background-color: chocolate;
+  box-shadow: 0px 4px 10px rgb(4, 11, 240);
+  text-align: center;
+}
+
+.img {
+  width: 100px;
+  height: 100px;
+  border: 2px solid black;
+  border-radius: 50%;
+  object-fit: contain;
+  text-shadow: rgba(0px, 4px, 10px, gray);
+  scrollbar-shadow-color: 2px grey;
+}
+
+.h1-div {
+  color: white;
+  text-shadow: grey;
+}
+
+.h2-div {
+  color: rgb(7, 5, 7);
+}
+
+.para-div {
+  color: white;
+  text-shadow: salmon;
+}
+
+.ul-tag {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  list-style: none;
+  color: rgba(18, 0, 212, 0.6);
+  text-align: center;
+}
+
+.t{
+    text-decoration: none;
+}
+.i{
+    text-decoration: none;
+}
+.l {
+    text-decoration: none;
+}
